@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorry Sakshi ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      background: linear-gradient(135deg, #ffd1dc, #ffe6f2);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }.container {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  max-width: 420px;
+}
+
+h1 {
+  color: #ff4b6e;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #ff8fa3;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.heart {
+  font-size: 60px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 10px 22px;
+  border: none;
+  background: #ff4b6e;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.btn:hover {
+  background: #ff2f5a;
+}
+
+.hidden {
+  display: none;
+  margin-top: 15px;
+  color: #ff4b6e;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.paw {
+  font-size: 22px;
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="heart">❤️</div>
+    <h1>Sorry, Sakshi!</h1>
+    <div class="subtitle">From: Atharva 🐾</div>
+    <p>
+      I know I messed up, and I really didn’t mean to hurt you.
+      You are very special to me, and I miss your smile.
+      Please forgive this silly me? 🥺💕
+    </p>
+    <button class="btn" onclick="showMessage()">Tap if you forgive me</button>
+    <div id="msg" class="hidden">Yayyy! Thank you, Sakshi! I promise to be more careful and make you smile every day 🌸💗</div>
+  </div>  <script>
+    function showMessage() {
+      document.getElementById('msg').style.display = 'block';
+    }
+  </script></body>
+</html>to 
